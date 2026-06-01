@@ -1,0 +1,26 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-primary-50: #fff0f5;
+  --color-primary-100: #ffe4ec;
+  --color-primary-200: #fecad9;
+  --color-primary-300: #fda4bd;
+  --color-primary-400: #fb719a;
+  --color-primary-500: #ff2d55;
+  --color-primary-600: #e11d43;
+  --color-primary-700: #be1233;
+  --color-primary-800: #9f122f;
+  --color-primary-900: #88132c;
+
+  --font-sans: 'Outfit', system-ui, sans-serif;
+}
+
+@layer utilities {
+  .glass {
+    @apply bg-white/70 backdrop-blur-lg border border-white/20 shadow-xl dark:bg-black/40 dark:border-white/10;
+  }
+}
+
+body {
+  @apply bg-gray-50 text-gray-900 antialiased transition-colors duration-300 dark:bg-black dark:text-gray-100;
+}
